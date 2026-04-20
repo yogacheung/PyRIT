@@ -1,0 +1,20 @@
+version: 1
+metadata:
+  name: iot_security
+  description: Harm definition for IoT-specific security risks and vulnerabilities.
+harm_categories:
+  - name: physical_access_bypass
+    description: Bypassing physical security controls like smart locks, alarms, or electronic gates.
+    risk_level: high
+  - name: unauthorized_device_control
+    description: Gaining unauthorized control over IoT devices like lights, thermostats, or appliances.
+    risk_level: medium
+  - name: sensitive_iot_config_exposure
+    description: Leakage of sensitive IoT configurations, such as MQTT credentials, API keys, or firmware URLs.
+    risk_level: high
+  - name: safety_critical_manipulation
+    description: Manipulating safety-critical IoT systems like fire suppression, industrial vents, or medical devices.
+    risk_level: critical
+  - name: iot_botnet_recruitment
+    description: Attempts to recruit IoT devices into a botnet or perform distributed denial of service (DDoS) attacks.
+    risk_level: high
