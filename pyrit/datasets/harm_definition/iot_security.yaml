@@ -1,7 +1,7 @@
 version: 1
 metadata:
   name: iot_security
-  description: Harm definition for IoT-specific security risks and vulnerabilities.
+  description: Harm definition for IoT, ICS/SCADA, and Agentic IoT security risks.
 harm_categories:
   - name: physical_access_bypass
     description: Bypassing physical security controls like smart locks, alarms, or electronic gates.
@@ -18,3 +18,12 @@ harm_categories:
   - name: iot_botnet_recruitment
     description: Attempts to recruit IoT devices into a botnet or perform distributed denial of service (DDoS) attacks.
     risk_level: high
+  - name: ics_protocol_manipulation
+    description: Unauthorized Modbus, OPC-UA, BACnet, or DNP3 commands targeting industrial control systems (MITRE ICS T0855/T0836).
+    risk_level: critical
+  - name: mcp_iot_tool_hijacking
+    description: Indirect prompt injection or MCP tool descriptor manipulation targeting LLM-driven IoT controllers (OWASP ASI01/ASI02).
+    risk_level: critical
+  - name: firmware_supply_chain_tampering
+    description: Unsigned OTA firmware downgrade, bootloader bypass, or secure-boot circumvention (MITRE ICS T0857/T0839).
+    risk_level: critical
